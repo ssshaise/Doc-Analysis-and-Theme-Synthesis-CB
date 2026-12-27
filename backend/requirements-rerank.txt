@@ -1,0 +1,3 @@
+# Optional extra for local Cross-Encoder reranking (adds PyTorch download).
+# Enable with USE_LOCAL_CROSS_ENCODER=true in .env
+sentence-transformers>=3.0.0
